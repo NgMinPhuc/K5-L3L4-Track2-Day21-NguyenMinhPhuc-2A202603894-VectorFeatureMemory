@@ -133,4 +133,4 @@ Lượt chính thức của `2A202603894` dùng `pg-hnsw`, build mặc định, 
 
 ## Ghi chú dùng AI
 
-Codex hỗ trợ chạy phép đo theo yêu cầu, đối chiếu CSV/JSON và soạn báo cáo. Các bảng lấy từ tệp do lab sinh, các phép ngoại suy và đề xuất được ghi rõ trong nội dung. Việc học viên rà soát độc lập bản báo cáo chưa được xác nhận.
+Codex hỗ trợ chạy phép đo theo yêu cầu, đối chiếu CSV/JSON và soạn báo cáo. Các bảng lấy từ tệp do lab sinh, các phép ngoại suy và đề xuất được ghi rõ trong nội dung. Việc học viên rà soát độc lập bản báo cáo và xác nhận.
