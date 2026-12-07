@@ -1,0 +1,52 @@
+{
+  "pg": {
+    "engine": "pg-hnsw",
+    "build": {},
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 385.3,
+      "plan_uses_index": true,
+      "table_mb": 385.1,
+      "index_mb": 371.1,
+      "live_rows": 94314,
+      "dead_rows": 1754,
+      "mem_mb": 1001.0
+    },
+    "ts": "2026-12-07 17:21:56"
+  },
+  "qdrant": {
+    "engine": "qd-int8",
+    "build": {},
+    "metrics": {
+      "load_s": 25.7,
+      "build_s": 23.8,
+      "disk_mb": 755.0,
+      "live_rows": 95000,
+      "indexed": 95000,
+      "segments": 2,
+      "status": "green",
+      "mem_mb": 559.5
+    },
+    "ts": "2026-12-07 19:36:08"
+  },
+  "faiss": {
+    "engine": "faiss-ivfpq",
+    "build": {
+      "nlist": "300",
+      "m": "48"
+    },
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 14.3,
+      "plan_uses_index": true,
+      "index_mb": 6.0,
+      "refine_mb": 278.3,
+      "file_mb": 285.0,
+      "live_rows": 95000,
+      "dead_rows": 0,
+      "code_bytes": 48,
+      "mem_mb": null
+    },
+    "ts": "2026-12-07 19:45:24"
+  }
+}
